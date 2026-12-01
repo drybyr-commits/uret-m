@@ -45,7 +45,7 @@ button{font-family:inherit;font-size:16px;font-weight:700;letter-spacing:.02em;p
       .then(function(k){return crypto.subtle.decrypt({name:'AES-GCM',iv:b64(V.iv)},k,b64(V.veri));})
       .then(function(d){return new TextDecoder('utf-8').decode(d);});
   }
-  function yaz(html){document.open();document.write(html);document.close();}
+  function yaz(html){var L='<a href="sevk/" style="position:fixed;right:18px;bottom:18px;display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;border:1px solid #c9a24b;background:rgba(6,22,48,.92);color:#ecd9a0;font:600 14px/1 Segoe UI,system-ui,sans-serif;text-decoration:none;z-index:99999;box-shadow:0 6px 20px rgba(0,0,0,.35)">&#128666; Sevkiyat Paneli &rarr;</a>';html=/<\/body>/i.test(html)?html.replace(/<\/body>/i,L+'</body>'):html+L;document.open();document.write(html);document.close();}
   function goster(html){
     if(document.readyState==='complete'){setTimeout(function(){yaz(html);},0);return;}
     window.addEventListener('load',function(){setTimeout(function(){yaz(html);},0);});
