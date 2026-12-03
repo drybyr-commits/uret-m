@@ -1,0 +1,2141 @@
+{
+ "olusturma": "2026-12-03",
+ "yontem": "Resmi BOCCHI siteleri (bocchiusa.com, bocchibagno.com) üzerinde model kodu ile arama; ürün sayfası okunabilen kodlarda ölçü/görsel/PDF doğrudan sayfadan alındı. Avrupa/Türkiye sitesi otomatik okumaya kapalı olduğundan yalnız bağlantı eklendi.",
+ "urunler": {
+  "1416": {
+   "kod": "1416",
+   "uretimAdi": "V-Tondo Rimless 54 Cm Asma Klozet",
+   "grup": "ASMA KLOZET",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/vettore-toilet-bowl-wall-hung-toilet-bowl-1416-002-0129-p",
+     "baslik": "VETTORE TOILET BOWL Wall-hung toilet bowl 1416-002-0129"
+    },
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/v-tondo-rimless-wall-mounted-toilet-with-concealed-bidet-entry-1416-001-0128-p",
+     "baslik": "V-Tondo Rimless Wall Mounted Toilet with Concealed Bidet Entry 1416-001-0128"
+    },
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/v-tondo-rimless-wall-mounted-toilet-without-bidet-pipe-1416-002-0129-p",
+     "baslik": "V-Tondo Rimless Wall Mounted Toilet without Bidet Pipe 1416-002-0129"
+    }
+   ],
+   "siteKodu": "1416-002-0129",
+   "siteAdi": "VETTORE TOILET BOWL",
+   "kategori": "Bathroom > Toilets > Wall-Hung Toilets",
+   "olcuDis": {
+    "length": "21.5\" (545 mm)",
+    "width": "14.25\" (360 mm)",
+    "height": "adjustable"
+   },
+   "olcuIc": null,
+   "uzunlukMm": 545.0,
+   "genislikMm": 360.0,
+   "yukseklikMm": null,
+   "agirlik": "60.08",
+   "gozSayisi": null,
+   "batarya": null,
+   "dolap": null,
+   "renkler": [
+    "Mat Beyaz"
+   ],
+   "renkKodlari": [
+    "1416-002-0129",
+    "1416-001-0129",
+    "1416-004-0129",
+    "1416-014-0129"
+   ],
+   "montaj": "Wall-hung toilet bowl",
+   "ozellikler": [
+    "Wash-down flush with Euro-front design",
+    "Rimless design",
+    "Compatible with in-wall tanks (sold separately), full or eco flush, dual and half flush",
+    "Extreme resistance to chip, discoloration, scratching and cracking",
+    "Limited Lifetime Warranty",
+    "Color-matched soft-close toilet seat sold separately"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/14160020129.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/14160020129.PT01.png",
+    "https://www.bocchiusa.com/uploads/products/14160020129.PT02.png",
+    "https://www.bocchiusa.com/uploads/products/14160020129.FRNT.png",
+    "https://www.bocchiusa.com/uploads/products/14160020129.SIDE.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": null,
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/vettore-toilet-bowl_1416-002-0129_ss.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Wall-Hung%20Toilet.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/vettore-toilet-bowl-wall-hung-toilet-bowl-1416-002-0129-p",
+   "durum": "dogrulandi",
+   "eslesmeNotu": "ABD sitesinde adı 'Vettore', Avrupa sitesinde 'V-Tondo'. Aynı model kodu."
+  },
+  "1639": {
+   "kod": "1639",
+   "uretimAdi": "Bocchi Uk 55 X 460 X 22 Cm Tek Göz Evye",
+   "grup": "EVYE",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1534": {
+   "kod": "1534",
+   "uretimAdi": "Milano 1394 Ün Yuvarlak Delikli Lavabosu",
+   "grup": "MİLANO LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1502": {
+   "kod": "1502",
+   "uretimAdi": "Milano 80 Cm Ince Kenarli Yuvarlak Delikli Lavabo",
+   "grup": "MİLANO LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1138": {
+   "kod": "1138",
+   "uretimAdi": "Bocchi 30 Inch Duz Panel Evye",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/classico-30-farmhouse-apron-front-fireclay-30quot-single-bowl-kitchen-sink-1138-001-0120-p",
+     "baslik": "CLASSICO 30 Farmhouse Apron Front Fireclay 30\" Single Bowl Kitchen Sink 1138-001-0120"
+    }
+   ],
+   "siteKodu": "1138-001-0120",
+   "siteAdi": "CLASSICO 30 Farmhouse Apron Front Fireclay 30\" Single Bowl Kitchen Sink",
+   "kategori": "Kitchen > Fireclay Kitchen Sinks > Fireclay Apron-Front Farmhouse Sinks",
+   "olcuDis": {
+    "length": "30\" (762 mm)",
+    "width": "18\" (457 mm)",
+    "height": "10\" (254 mm)"
+   },
+   "olcuIc": {
+    "length": "28 1/2\" (724 mm)",
+    "width": "16 1/2\" (419 mm)",
+    "height": "8 1/2\" (216 mm)"
+   },
+   "uzunlukMm": 762.0,
+   "genislikMm": 457.0,
+   "yukseklikMm": 254.0,
+   "agirlik": "76.81 lbs (35 kg)",
+   "gozSayisi": "1",
+   "batarya": "No faucet hole",
+   "dolap": "33\" (838 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1138-001-0120",
+    "1138-002-0120",
+    "1138-004-0120",
+    "1138-006-0120",
+    "1138-010-0120",
+    "1138-014-0120",
+    "1138-020-0120",
+    "1138-025-0120"
+   ],
+   "montaj": "Apron front (farmhouse), çift yönlü montaj, dört yüzü sırlı",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Reversible apron-front, finished on all four sides",
+    "Resists chip, discoloration, scratching and cracking",
+    "Handles extreme heat from pots and pans",
+    "Removable bottom grid and strainer included",
+    "Garbage disposal compatible",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/11380010120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/11380010120.FRNT.jpg",
+    "https://www.bocchiusa.com/uploads/products/11380010120.SIDE.jpg",
+    "https://www.bocchiusa.com/uploads/products/11380010120.TOPP.jpg"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": "https://www.bocchiusa.com/uploads/files/technical_drawings/1138XXX0120_TD.pdf",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/classico-30_1138-001-0120_ss.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-FIRECLAY%20APRON%20FRONT%20KITCHEN%20SINKS-05-02-23%20FINAL.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/classico-30-farmhouse-apron-front-fireclay-30quot-single-bowl-kitchen-sink-1138-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1359": {
+   "kod": "1359",
+   "uretimAdi": "18X18X9 Ta(Tezgah Alti)Merkezi̇ Si̇fon",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/sotto-18-undermount-fireclay-18quot-single-bowl-kitchen-sink-1359-001-0120-p",
+     "baslik": "SOTTO 18 Undermount Fireclay 18\" Single Bowl Kitchen Sink 1359-001-0120"
+    }
+   ],
+   "siteKodu": "1359-001-0120",
+   "siteAdi": "SOTTO 18 Undermount Fireclay 18\" Single Bowl Kitchen Sink",
+   "kategori": "Kitchen > Workstation Sinks > Fireclay Workstation Sinks",
+   "olcuDis": {
+    "length": "18\" (381 mm)",
+    "width": "18\" (457 mm)",
+    "height": "8\" (203 mm)"
+   },
+   "olcuIc": {
+    "length": "15\" (381 mm)",
+    "width": "15\" (381 mm)",
+    "height": "7 7/8\" (200 mm)"
+   },
+   "uzunlukMm": 381.0,
+   "genislikMm": 457.0,
+   "yukseklikMm": 203.0,
+   "agirlik": "32.67 lbs (15 kg)",
+   "gozSayisi": "1",
+   "batarya": "No faucet hole",
+   "dolap": "24\" (610 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1359-001-0120",
+    "1359-002-0120",
+    "1359-004-0120",
+    "1359-005-0120",
+    "1359-006-0120",
+    "1359-010-0120",
+    "1359-014-0120",
+    "1359-020-0120",
+    "1359-025-0120"
+   ],
+   "montaj": "Undermount, Drop-In veya Semi-Reveal",
+   "ozellikler": [
+    "Fireclay body with fused glaze; non-porous, scratch and stain resistant",
+    "Extreme resistance to chip, discoloration, scratching and cracking",
+    "Deals with extreme heat from pots and pans",
+    "Removable protective bottom grid and strainer included",
+    "Can accommodate a garbage disposal, no special flange required",
+    "Limited Lifetime Warranty",
+    "Semi-reveal creates workstation ledge for select accessories"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/1359-001-0120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/images/1359-001-0120.00.jpg",
+    "https://www.bocchiusa.com/uploads/images/1359-001-0120.02.jpg",
+    "https://www.bocchiusa.com/uploads/images/1359-001-0120.03.jpg"
+   ],
+   "teknikResimGorsel": "https://www.bocchiusa.com/uploads/templates/Undermount/1359.jpg",
+   "teknikResimTuru": "Montaj şablonu (resmi)",
+   "pdfTeknik": "https://www.bocchiusa.com/uploads/files/technical_drawings/1359XXX0120_TD.pdf",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1359_KitchenSink_TechnicalSheet_SS1020-V1-0517.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-DUAL%20MOUNT%20KITCHEN%20SINKS-3-30-22%20(1).pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/sotto-18-undermount-fireclay-18quot-single-bowl-kitchen-sink-1359-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1376": {
+   "kod": "1376",
+   "uretimAdi": "Veneto Project İnce Kenarli 60 Cm Lavabo",
+   "grup": "MİLANO LAVABO",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/milano-24-bathroom-sink-with-single-hole-faucet-setting-1376-006-0126-p",
+     "baslik": "MILANO 24 Bathroom sink with single-hole faucet setting 1376-006-0126"
+    },
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/milano-countertopwall-mounted-washbasin-1376-001-0126-p",
+     "baslik": "Milano Countertop/Wall Mounted Washbasin 1376-001-0126"
+    }
+   ],
+   "siteKodu": "1376-006-0126",
+   "siteAdi": "MILANO 24 Bathroom sink with single-hole faucet setting",
+   "kategori": "Bathroom > Sinks > Wall-Hung and Console Sinks",
+   "olcuDis": {
+    "length": "23.82\" (605 mm)",
+    "width": "18.31\" (465 mm)",
+    "height": "5.12\" (130 mm)"
+   },
+   "olcuIc": null,
+   "uzunlukMm": 605.0,
+   "genislikMm": 465.0,
+   "yukseklikMm": 130.0,
+   "agirlik": "34.92",
+   "gozSayisi": null,
+   "batarya": "single-hole",
+   "dolap": null,
+   "renkler": [
+    "Mat Gri"
+   ],
+   "renkKodlari": [
+    "1376-006-0126",
+    "1376-001-0126",
+    "1376-002-0126",
+    "1376-004-0126",
+    "1376-010-0126",
+    "1376-012-0126",
+    "1376-014-0126",
+    "1376-029-0126",
+    "1376-033-0126"
+   ],
+   "montaj": "Duvara asma, metal konsol ayak veya tezgah üstü",
+   "ozellikler": [
+    "Unique modern shape",
+    "High-pressure casted fine fireclay; extreme resistance to chip and staining",
+    "Resistant to extreme heat (up to 2000 °F)",
+    "With overflow",
+    "Compatible with metal console legs",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/13760060126.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/13760060126.PT01.png",
+    "https://www.bocchiusa.com/uploads/products/13760060126.PT02.png",
+    "https://www.bocchiusa.com/uploads/products/13760060126.PT03.jpg"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": null,
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1376_MilanoLav_TechnicalSheet_SSb001-V4-0424.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/BOCCHI-manual-BATHROOM%20SINKS%20WALL-MOUNT%20AND%20COUNTER%20SET-RN-12-26-22.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/milano-24-bathroom-sink-with-single-hole-faucet-setting-1376-006-0126-p",
+   "durum": "dogrulandi",
+   "eslesmeNotu": "Üretimde 'Veneto Project 60 cm', sitede 'Milano 24 / Milano Countertop' (605 mm). Ölçü uyumlu."
+  },
+  "1166": {
+   "kod": "1166",
+   "uretimAdi": "Fenice 53 Cm Asma Klozet",
+   "grup": "ASMA KLOZET",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/fenice-rimless-wall-mounted-toilet-without-bidet-pipe-1166-001-0129-p",
+     "baslik": "Fenice Rimless Wall Mounted Toilet without Bidet Pipe 1166-001-0129"
+    }
+   ],
+   "durum": "baglanti",
+   "siteAdi": "Fenice Rimless Wall Mounted Toilet without Bidet Pipe 1166-001-0129"
+  },
+  "1362": {
+   "kod": "1362",
+   "uretimAdi": "32X19X10 Ta(Tezgah Alti)Tek Göz Merkezi̇ Si̇fon",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/sotto-32-undermount-fireclay-32quot-single-bowl-kitchen-sink-1362-001-0120-p",
+     "baslik": "SOTTO 32 Undermount Fireclay 32\" Single Bowl Kitchen Sink 1362-001-0120"
+    }
+   ],
+   "siteKodu": "1362-001-0120",
+   "siteAdi": "SOTTO 32 Undermount Fireclay 32\" Single Bowl Kitchen Sink",
+   "kategori": "Kitchen > Workstation Sinks > Fireclay Workstation Sinks",
+   "olcuDis": {
+    "length": "32\" (813 mm)",
+    "width": "19\" (483 mm)",
+    "height": "10\" (254 mm)"
+   },
+   "olcuIc": {
+    "length": "28 7/8\" (733 mm)",
+    "width": "15 7/8\" (403 mm)",
+    "height": "8 7/8\" (225 mm)"
+   },
+   "uzunlukMm": 813.0,
+   "genislikMm": 483.0,
+   "yukseklikMm": 254.0,
+   "agirlik": "59.26 lbs (sayfada kg değeri çelişkili)",
+   "gozSayisi": "1",
+   "batarya": "No faucet hole",
+   "dolap": "36\" (914 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1362-001-0120",
+    "1362-002-0120",
+    "1362-004-0120",
+    "1362-006-0120",
+    "1362-010-0120",
+    "1362-014-0120",
+    "1362-020-0120",
+    "1362-025-0120"
+   ],
+   "montaj": "Undermount, Drop-In veya Semi-Reveal",
+   "ozellikler": [
+    "Fireclay body with fused glaze; non-porous, scratch and stain resistant",
+    "Extreme resistance to chip, discoloration, scratching and cracking",
+    "Deals with extreme heat from pots and pans",
+    "Removable protective bottom grid and strainer included",
+    "Can accommodate a garbage disposal",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/1362-001-0120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/images/1362-001-0120.02.jpg",
+    "https://www.bocchiusa.com/uploads/images/1362-001-0120.03.jpg",
+    "https://www.bocchiusa.com/uploads/images/1362-001-0120.05.jpg"
+   ],
+   "teknikResimGorsel": "https://www.bocchiusa.com/uploads/templates/Undermount/1362.jpg",
+   "teknikResimTuru": "Montaj şablonu (resmi)",
+   "pdfTeknik": "https://www.bocchiusa.com/uploads/files/technical_drawings/1362XXX0120_TD.pdf",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/sotto-32_1362-001-0120_ss.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-DUAL%20MOUNT%20KITCHEN%20SINKS-3-30-22%20(1).pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/sotto-32-undermount-fireclay-32quot-single-bowl-kitchen-sink-1362-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1476": {
+   "kod": "1476",
+   "uretimAdi": "Bocchi Slim Line 55X37 Cm Counter Top Wb",
+   "grup": "ÇANAK LAVABO",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/sottile-23-vessel-sink-1476-001-0125-p",
+     "baslik": "SOTTILE 23 Vessel sink 1476-001-0125"
+    },
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/sottile-slim-line-countertop-washbasin-1476-001-0125-p",
+     "baslik": "Sottile Slim Line Countertop Washbasin 1476-001-0125"
+    },
+    {
+     "site": "BOCCHI Türkiye (TR)",
+     "url": "https://www.bocchibagno.com/sottile-slim-line-tezgah-ustu-lavabo-1476-001-0125-p",
+     "baslik": "Sottile Slim Line Tezgah Üstü Lavabo 1476-001-0125"
+    }
+   ],
+   "siteKodu": "1476-001-0125",
+   "siteAdi": "SOTTILE 23 Vessel sink",
+   "kategori": "Bathroom > Sinks > Vessels",
+   "olcuDis": {
+    "length": "22.5\"",
+    "width": "15\"",
+    "height": "5\""
+   },
+   "olcuIc": null,
+   "uzunlukMm": null,
+   "genislikMm": null,
+   "yukseklikMm": null,
+   "agirlik": "27",
+   "gozSayisi": null,
+   "batarya": "none",
+   "dolap": null,
+   "renkler": [
+    "Beyaz"
+   ],
+   "renkKodlari": [
+    "1476-001-0125",
+    "1476-002-0125",
+    "1476-004-0125",
+    "1476-006-0125",
+    "1476-010-0125",
+    "1476-012-0125",
+    "1476-014-0125",
+    "1476-029-0125",
+    "1476-033-0125",
+    "1476-401-0125",
+    "1476-403-0125"
+   ],
+   "montaj": "Tezgah üstü (vessel) veya yarı gömme",
+   "ozellikler": [
+    "High-pressure casted fine fireclay; delicately carved outside edges",
+    "Unique modern shape",
+    "Extreme resistance to chip, discoloration, scratching and cracking",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/14760010125.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/14760010125.PT01.png",
+    "https://www.bocchiusa.com/uploads/products/14760010125.FRNT.png",
+    "https://www.bocchiusa.com/uploads/products/14760010125.SIDE.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": null,
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1476_SottileVessel_TechnicalSheet_SSb001-V1-0120.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/BOCCHI-manual-VESSEL-BATHROOM-SINKS-12-26-22.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/sottile-23-vessel-sink-1476-001-0125-p",
+   "durum": "dogrulandi"
+  },
+  "1296": {
+   "kod": "1296",
+   "uretimAdi": "Belfat Sink",
+   "grup": "EVYE",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1504": {
+   "kod": "1504",
+   "uretimAdi": "Bocchi Usa 33 X 19 Inch Tek Gözlü Step Rim Farmhouse Evye",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/contempo-33-step-rim-farmhouse-apron-front-fireclay-33quot-single-bowl-kitchen-sink-with-step-rim-1504-001-0120-p",
+     "baslik": "CONTEMPO 33 STEP RIM Farmhouse Apron Front Fireclay 33\" Single Bowl Kitchen Sink with Step Rim 1504-001-0120"
+    }
+   ],
+   "siteKodu": "1504-001-0120",
+   "siteAdi": "CONTEMPO 33 STEP RIM Farmhouse Apron Front Fireclay 33\" Single Bowl Kitchen Sink with Step Rim",
+   "kategori": "Kitchen > Workstation Sinks > Fireclay Workstation Sinks",
+   "olcuDis": {
+    "length": "33\" (864 mm)",
+    "width": "19\" (482 mm)",
+    "height": "10\" (254 mm)"
+   },
+   "olcuIc": {
+    "length": "30.5\" (775 mm)",
+    "width": "17.5\" (444 mm)",
+    "height": "8 7/8\" (226 mm)"
+   },
+   "uzunlukMm": 864.0,
+   "genislikMm": 482.0,
+   "yukseklikMm": 254.0,
+   "agirlik": "112.34 lbs (50.96 kg)",
+   "gozSayisi": "1",
+   "batarya": null,
+   "dolap": "36\" (914 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1504-001-0120",
+    "1504-002-0120",
+    "1504-004-0120",
+    "1504-006-0120",
+    "1504-010-0120",
+    "1504-014-0120",
+    "1504-020-0120",
+    "1504-025-0120"
+   ],
+   "montaj": "Apron front (farmhouse), çift yönlü montaj",
+   "ozellikler": [
+    "Integrated workstation ledge",
+    "High-pressure cast fine fireclay",
+    "Reversible apron front, finished on all four sides",
+    "Heat resistant up to 2000 °F",
+    "Cutting board and colander included",
+    "Garbage disposal compatible",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/15040010120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/1504-001-0120.PT00.jpg",
+    "https://www.bocchiusa.com/uploads/products/15040010120.PT02.png",
+    "https://www.bocchiusa.com/uploads/products/15040010120.FRNT.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": "https://www.bocchiusa.com/uploads/files/technical_drawings/15040120_t.pdf",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1504_KitchenSink_TechnicalSheet_SS-V1-02.2020.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-FIRECLAY%20APRON%20FRONT%20KITCHEN%20SINKS-05-02-23%20FINAL.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/contempo-33-step-rim-farmhouse-apron-front-fireclay-33quot-single-bowl-kitchen-sink-with-step-rim-1504-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1636": {
+   "kod": "1636",
+   "uretimAdi": "Bocchi Uk 55 X 460 X 22 Cn 1,5 Göz Evye",
+   "grup": "EVYE",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1295": {
+   "kod": "1295",
+   "uretimAdi": "Venezia Rimless 57 Cm Asma Klozet",
+   "grup": "ASMA KLOZET",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/venezia-rimless-wall-mounted-toilet-without-bidet-pipe-1295-001-0129-p",
+     "baslik": "Venezia Rimless Wall Mounted Toilet without Bidet Pipe 1295-001-0129"
+    }
+   ],
+   "durum": "baglanti",
+   "siteAdi": "Venezia Rimless Wall Mounted Toilet without Bidet Pipe 1295-001-0129"
+  },
+  "1358": {
+   "kod": "1358",
+   "uretimAdi": "18X12X8 Ta(Tezgah Alti) Merkezi̇ Si̇fon",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/sotto-12-undermount-fireclay-12quot-single-bowl-kitchen-sink-1358-001-0120-p",
+     "baslik": "SOTTO 12 Undermount Fireclay 12\" Single Bowl Kitchen Sink 1358-001-0120"
+    }
+   ],
+   "siteKodu": "1358-001-0120",
+   "siteAdi": "SOTTO 12 Undermount Fireclay 12\" Single Bowl Kitchen Sink",
+   "kategori": "Kitchen > Fireclay Kitchen Sinks > Fireclay Undermount/Drop-In Sinks",
+   "olcuDis": {
+    "length": "12\" (sayfada 229 mm)",
+    "width": "18\" (457 mm)",
+    "height": "8\" (203 mm)"
+   },
+   "olcuIc": {
+    "length": "9\" (229 mm)",
+    "width": "15\" (381 mm)",
+    "height": "6 7/8\" (175 mm)"
+   },
+   "uzunlukMm": 229.0,
+   "genislikMm": 457.0,
+   "yukseklikMm": 203.0,
+   "agirlik": "22.88 lbs (10 kg)",
+   "gozSayisi": "1",
+   "batarya": "No faucet hole",
+   "dolap": "18\" (457 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1358-001-0120",
+    "1358-002-0120",
+    "1358-004-0120",
+    "1358-006-0120",
+    "1358-010-0120",
+    "1358-014-0120",
+    "1358-020-0120",
+    "1358-025-0120"
+   ],
+   "montaj": "Undermount veya Drop-In",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Resists chips, discoloration, scratching, cracking",
+    "Handles extreme heat",
+    "Strainer included",
+    "Garbage disposal compatible",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/13580010120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/13580010120.TOPP.png",
+    "https://www.bocchiusa.com/uploads/products/13580010120.FRNT.png",
+    "https://www.bocchiusa.com/uploads/products/13580010120.LTNG.jpg"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": "https://www.bocchiusa.com/uploads/files/technical_drawings/1358XXX0120_TD.pdf",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/sotto-12_1358-001-0120_ss.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-DUAL%20MOUNT%20KITCHEN%20SINKS-3-30-22%20(1).pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/sotto-12-undermount-fireclay-12quot-single-bowl-kitchen-sink-1358-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1114": {
+   "kod": "1114",
+   "uretimAdi": "Etna Çanak Lavabo Elips Form",
+   "grup": "ÇANAK LAVABO",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://bocchiusa.com/?name=etna-vessel_1114-033-0125&pg=product",
+     "baslik": "ETNA VESSEL SINK - Matte Mint Green (1114-033-0125)"
+    },
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/etna-bowl-washbasin-1114-001-0125-p",
+     "baslik": "Etna Bowl Washbasin 1114-001-0125"
+    }
+   ],
+   "durum": "baglanti",
+   "siteAdi": "ETNA VESSEL SINK - Matte Mint Green (1114-033-0125)",
+   "eslesmeNotu": "ABD bağlantısı ürün sayfasını açmadı; yalnız Avrupa sayfası var."
+  },
+  "1352": {
+   "kod": "1352",
+   "uretimAdi": "33X19X10 Tek Göz Af Merkezi̇ Si̇fon",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/contempo-33-farmhouse-apron-front-fireclay-33quot-single-bowl-kitchen-sink-1352-001-0120-p",
+     "baslik": "CONTEMPO 33 Farmhouse Apron Front Fireclay 33\" Single Bowl Kitchen Sink 1352-001-0120"
+    }
+   ],
+   "siteKodu": "1352-001-0120",
+   "siteAdi": "CONTEMPO 33 Farmhouse Apron Front Fireclay 33\" Single Bowl Kitchen Sink",
+   "kategori": "Kitchen > Fireclay Kitchen Sinks > Fireclay Apron-Front Farmhouse Sinks",
+   "olcuDis": {
+    "length": "33\" (sayfada 800 mm — çelişkili)",
+    "width": "19\" (483 mm)",
+    "height": "10\" (254 mm)"
+   },
+   "olcuIc": {
+    "length": "31 1/2\" (800 mm)",
+    "width": "17 1/2\" (444 mm)",
+    "height": "8 1/2\" (216 mm)"
+   },
+   "uzunlukMm": 800.0,
+   "genislikMm": 483.0,
+   "yukseklikMm": 254.0,
+   "agirlik": "99.1 lbs (45 kg)",
+   "gozSayisi": "1",
+   "batarya": "No faucet hole",
+   "dolap": "36\" (914 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1352-001-0120",
+    "1352-002-0120",
+    "1352-004-0120",
+    "1352-006-0120",
+    "1352-010-0120",
+    "1352-014-0120",
+    "1352-020-0120",
+    "1352-025-0120"
+   ],
+   "montaj": "Apron front (farmhouse), çift yönlü montaj",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Reversible apron front, finished on all four sides",
+    "Resists chips, discoloration, scratching, cracking",
+    "Removable bottom grid and strainer",
+    "Garbage disposal compatible",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/13520010120.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/13520010120.PT00.png",
+    "https://www.bocchiusa.com/uploads/products/13520010120.TOPP.png",
+    "https://www.bocchiusa.com/uploads/products/13520010120.FRNT.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": "https://www.bocchiusa.com/uploads/files/technical_drawings/1352XXX0120_TD.pdf",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/contempo-33_1352-001-0120_ss.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-FIRECLAY%20APRON%20FRONT%20KITCHEN%20SINKS-05-02-23%20FINAL.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/contempo-33-farmhouse-apron-front-fireclay-33quot-single-bowl-kitchen-sink-1352-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1419": {
+   "kod": "1419",
+   "uretimAdi": "Pliger 37X23 Cm Mini Lavabo Armatür Sağda",
+   "grup": "LAVABO",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/milano-15-rt-petite-wall-hung-sink-with-single-hole-faucet-on-right-side-facing-1419-001-0126-p",
+     "baslik": "MILANO 15 (Rt.) Petite wall-hung sink with single-hole faucet on right-side-facing 1419-001-0126"
+    },
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/milano-countertopwall-mounted-washbasin-1419-001-0126-p",
+     "baslik": "Milano Countertop/Wall Mounted Washbasin 1419-001-0126"
+    }
+   ],
+   "siteKodu": "1419-001-0126",
+   "siteAdi": "MILANO 15 (Rt.) Petite wall-hung sink, faucet right",
+   "kategori": "Bathroom > Sinks > Wall-Hung and Console Sinks",
+   "olcuDis": {
+    "length": "14.75\" (374.65 mm)",
+    "width": "9\" (226.6 mm)",
+    "height": "4.5\" (114.3 mm)"
+   },
+   "olcuIc": null,
+   "uzunlukMm": 374.65,
+   "genislikMm": 226.6,
+   "yukseklikMm": 114.3,
+   "agirlik": "13.10 lbs (5.95 kg)",
+   "gozSayisi": null,
+   "batarya": "single-hole (sağda)",
+   "dolap": null,
+   "renkler": [
+    "Beyaz"
+   ],
+   "renkKodlari": [
+    "1419-001-0126",
+    "1419-002-0126",
+    "1419-004-0126",
+    "1419-005-0126",
+    "1419-006-0126",
+    "1419-010-0126",
+    "1419-012-0126",
+    "1419-014-0126",
+    "1419-029-0126",
+    "1419-033-0126"
+   ],
+   "montaj": "Duvara asma veya tezgah üstü",
+   "ozellikler": [
+    "Petite size for small spaces",
+    "High-pressure casted fine fireclay",
+    "Extreme resistance to chip, discoloration, scratching and cracking",
+    "Resistant to extreme heat up to 2000 °F",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/14190010126.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/14190010126.PT01.png",
+    "https://www.bocchiusa.com/uploads/products/14190010126.FRNT.png",
+    "https://www.bocchiusa.com/uploads/products/14190010126.SIDE.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": null,
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1419_MilanoLav_TechnicalSheet_SSb001-V3-1022.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/BOCCHI-manual-BATHROOM%20SINKS%20WALL-MOUNT%20AND%20COUNTER%20SET-RN-12-26-22.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/milano-15-rt-petite-wall-hung-sink-with-single-hole-faucet-on-right-side-facing-1419-001-0126-p",
+   "durum": "dogrulandi",
+   "eslesmeNotu": "Üretimde 'Pliger 37x23 armatür sağda', sitede 'Milano 15 (Rt.)' 374,65 × 226,6 mm. Ölçü uyumlu."
+  },
+  "1474": {
+   "kod": "1474",
+   "uretimAdi": "Yeni Taşma Yüzüklü Ürün Ince Kenarli 60 Cm Ürün",
+   "grup": "MİLANO LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1006": {
+   "kod": "1006",
+   "uretimAdi": "Teormina Tezgah Alti Lavabo",
+   "grup": "LAVABO",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/scala-arch-undercounter-washbasin-1006-001-0125-p",
+     "baslik": "Scala Arch Undercounter Washbasin 1006-001-0125"
+    }
+   ],
+   "durum": "kontrol",
+   "siteAdi": "Scala Arch Undercounter Washbasin 1006-001-0125",
+   "kontrolNotu": "Üretim adı 'Teormina Tezgah Altı Lavabo', sitede 'Scala Arch Undercounter Washbasin'. Tip (tezgah altı) uyumlu, ad farklı."
+  },
+  "1360": {
+   "kod": "1360",
+   "uretimAdi": "27X19X10 Ta(Tezgah Alti)Merkezi̇ Si̇fon",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/sotto-27-undermount-fireclay-27quot-single-bowl-kitchen-sink-1360-001-0120-p",
+     "baslik": "SOTTO 27 Undermount Fireclay 27\" Single Bowl Kitchen Sink 1360-001-0120"
+    }
+   ],
+   "siteKodu": "1360-001-0120",
+   "siteAdi": "SOTTO 27 Undermount Fireclay 27\" Single Bowl Kitchen Sink",
+   "kategori": "Kitchen > Workstation Sinks > Fireclay Workstation Sinks",
+   "olcuDis": {
+    "length": "26 3/4\" (sayfada 603 mm)",
+    "width": "19\" (483 mm)",
+    "height": "10\" (254 mm)"
+   },
+   "olcuIc": {
+    "length": "23 3/4\" (603 mm)",
+    "width": "15 7/8\" (403 mm)",
+    "height": "7 7/8\" (200 mm)"
+   },
+   "uzunlukMm": 603.0,
+   "genislikMm": 483.0,
+   "yukseklikMm": 254.0,
+   "agirlik": "50.57 lbs (23 kg)",
+   "gozSayisi": "1",
+   "batarya": "No faucet hole",
+   "dolap": "30\" (762 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1360-001-0120",
+    "1360-002-0120",
+    "1360-004-0120",
+    "1360-005-0120",
+    "1360-006-0120",
+    "1360-010-0120",
+    "1360-014-0120",
+    "1360-020-0120",
+    "1360-025-0120"
+   ],
+   "montaj": "Undermount, Drop-In veya Semi-Reveal",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Resists chips, discoloration, scratching, cracking",
+    "Removable bottom grid and strainer",
+    "Garbage disposal compatible",
+    "Semi-reveal workstation ledge option",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/1360-001-0120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/1360-001-0120.PT00.jpg",
+    "https://www.bocchiusa.com/uploads/products/1360-001-0120.PT01.jpg",
+    "https://www.bocchiusa.com/uploads/products/13600010120.TOPP.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": "https://www.bocchiusa.com/uploads/files/technical_drawings/1360XXX0120_TD.pdf",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/sotto-27_1360-001-0120_ss.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-DUAL%20MOUNT%20KITCHEN%20SINKS-3-30-22%20%281%29.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/sotto-27-undermount-fireclay-27quot-single-bowl-kitchen-sink-1360-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1348": {
+   "kod": "1348",
+   "uretimAdi": "36X19X10 Çi̇ft Göz Af Step Ri̇m",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/contempo-36d-step-rim-farmhouse-apron-front-fireclay-36quot-double-bowl-kitchen-sink-with-step-rim-1348-001-0120-p",
+     "baslik": "CONTEMPO 36D STEP RIM Farmhouse Apron Front Fireclay 36\" Double Bowl Kitchen Sink with Step Rim 1348-001-0120"
+    }
+   ],
+   "siteKodu": "1348-001-0120",
+   "siteAdi": "CONTEMPO 36D STEP RIM Farmhouse Apron Front Fireclay 36\" Double Bowl Kitchen Sink with Step Rim",
+   "kategori": "Kitchen > Workstation Sinks > Fireclay Workstation Sinks",
+   "olcuDis": {
+    "length": "36\" (914 mm)",
+    "width": "19\" (482 mm)",
+    "height": "10\" (254 mm)"
+   },
+   "olcuIc": {
+    "length": "34 1/2\" (876 mm)",
+    "width": "17 1/2\" (444 mm)",
+    "height": "8 7/8\" (226 mm)"
+   },
+   "uzunlukMm": 914.0,
+   "genislikMm": 482.0,
+   "yukseklikMm": 254.0,
+   "agirlik": "118.34 lbs (53.7 kg)",
+   "gozSayisi": "2",
+   "batarya": "No faucet hole",
+   "dolap": "39\" (991 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1348-001-0120",
+    "1348-002-0120",
+    "1348-004-0120",
+    "1348-006-0120",
+    "1348-010-0120",
+    "1348-014-0120",
+    "1348-020-0120",
+    "1348-025-0120"
+   ],
+   "montaj": "Apron front (farmhouse), çift yönlü montaj",
+   "ozellikler": [
+    "Integrated workstation ledge",
+    "High-pressure cast fine fireclay",
+    "Reversible apron front",
+    "Removable bottom grid and strainer",
+    "Garbage disposal compatible",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/13480010120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/1348-001-0120.PT00.jpg",
+    "https://www.bocchiusa.com/uploads/products/13480010120.FRNT.png",
+    "https://www.bocchiusa.com/uploads/products/1348-001-0120.TOPP.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": null,
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/contempo-36d-step-rim_1348-001-0120_ss.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-FIRECLAY%20APRON%20FRONT%20KITCHEN%20SINKS-05-02-23%20FINAL.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/contempo-36d-step-rim-farmhouse-apron-front-fireclay-36quot-double-bowl-kitchen-sink-with-step-rim-1348-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1392": {
+   "kod": "1392",
+   "uretimAdi": "Bocchi Köşe Lavabo",
+   "grup": "LAVABO",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/milano-corner-wall-hung-corner-sink-1392-012-0126-p",
+     "baslik": "MILANO CORNER Wall-hung corner sink 1392-012-0126"
+    }
+   ],
+   "siteKodu": "1392-012-0126",
+   "siteAdi": "MILANO CORNER Wall-hung corner sink",
+   "kategori": "Bathroom > Sinks > Wall-Hung and Console Sinks",
+   "olcuDis": {
+    "length": "13.4\" (315 mm)",
+    "width": "13.4\" (315 mm)",
+    "height": "3.74\" (95 mm)"
+   },
+   "olcuIc": null,
+   "uzunlukMm": 315.0,
+   "genislikMm": 315.0,
+   "yukseklikMm": 95.0,
+   "agirlik": "8.2",
+   "gozSayisi": null,
+   "batarya": "single-hole",
+   "dolap": null,
+   "renkler": [
+    "Turuncu"
+   ],
+   "renkKodlari": [
+    "1392-012-0126",
+    "1392-001-0126",
+    "1392-002-0126",
+    "1392-004-0126",
+    "1392-006-0126",
+    "1392-010-0126",
+    "1392-014-0126",
+    "1392-029-0126",
+    "1392-033-0126"
+   ],
+   "montaj": "Duvara asma (köşe)",
+   "ozellikler": [
+    "Single-hole faucet setting with overflow",
+    "High-pressure cast fine fireclay",
+    "Corner shape for small spaces",
+    "Heat resistant up to 2000 °F",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/1392-012-0126.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/1392-012-0126.PT02.png",
+    "https://www.bocchiusa.com/uploads/products/1392-012-0126.TOPP.png",
+    "https://www.bocchiusa.com/uploads/products/1392-012-0126.SIDE.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": null,
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1392%20Spec%20Sheet%20Updated.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/BOCCHI-manual-BATHROOM%20SINKS%20WALL-MOUNT%20AND%20COUNTER%20SET-RN-12-26-22.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/milano-corner-wall-hung-corner-sink-1392-012-0126-p",
+   "durum": "dogrulandi",
+   "eslesmeNotu": "Üretimde 'Köşe Lavabo', sitede 'Milano Corner'."
+  },
+  "1099": {
+   "kod": "1099",
+   "uretimAdi": "White House 24'' Tek Göz Düz Desen",
+   "grup": "EVYE",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1393": {
+   "kod": "1393",
+   "uretimAdi": "Veneto Project İnce Kenarli Çift Göz 120 Cm Lavabo",
+   "grup": "MİLANO LAVABO",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/milano-48d-bathroom-sink-with-double-basin-and-2-single-hole-faucet-settings-1393-004-0132-p",
+     "baslik": "MILANO 48D Bathroom sink with double basin and 2 single-hole faucet settings 1393-004-0132"
+    },
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/milano-countertopwall-mounted-washbasin-1393-001-0132-p",
+     "baslik": "Milano Countertop/Wall Mounted Washbasin 1393-001-0132"
+    }
+   ],
+   "siteKodu": "1393-004-0132",
+   "siteAdi": "MILANO 48D Bathroom sink with double basin",
+   "kategori": "Bathroom > Sinks > Wall-Hung and Console Sinks",
+   "olcuDis": {
+    "length": "47.5\" (1204 mm)",
+    "width": "18.5\" (465 mm)",
+    "height": "5.12\" (130 mm)"
+   },
+   "olcuIc": null,
+   "uzunlukMm": 1204.0,
+   "genislikMm": 465.0,
+   "yukseklikMm": 130.0,
+   "agirlik": "72.53",
+   "gozSayisi": null,
+   "batarya": "2 × single-hole",
+   "dolap": null,
+   "renkler": [
+    "Mat Siyah"
+   ],
+   "renkKodlari": [
+    "1393-004-0132",
+    "1393-001-0132",
+    "1393-002-0132",
+    "1393-006-0132",
+    "1393-010-0132",
+    "1393-012-0132",
+    "1393-014-0132",
+    "1393-029-0132",
+    "1393-033-0132"
+   ],
+   "montaj": "Duvara asma, metal konsol ayak veya tezgah üstü",
+   "ozellikler": [
+    "Double basin",
+    "High-pressure casted fine fireclay",
+    "Extreme resistance to chip, discoloration, scratching and cracking",
+    "With overflow",
+    "Compatible with metal console legs",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/13930040132.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/13930040132.PT01.png",
+    "https://www.bocchiusa.com/uploads/products/13930040132.PT02.png",
+    "https://www.bocchiusa.com/uploads/products/13930040132.PT03.jpg"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": null,
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1393_MilanoLav_TechnicalSheet_SSb001-V2-0424.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/BOCCHI-manual-BATHROOM%20SINKS%20WALL-MOUNT%20AND%20COUNTER%20SET-RN-12-26-22.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/milano-48d-bathroom-sink-with-double-basin-and-2-single-hole-faucet-settings-1393-004-0132-p",
+   "durum": "dogrulandi",
+   "eslesmeNotu": "Üretimde 'Veneto Project 120 cm çift göz', sitede 'Milano 48D' (1204 mm). Ölçü uyumlu."
+  },
+  "1139": {
+   "kod": "1139",
+   "uretimAdi": "Bocchi 33 Inch Duz Panel Evye",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/classico-33d-farmhouse-apron-front-fireclay-33quot-double-bowl-kitchen-sink-1139-001-0120-p",
+     "baslik": "CLASSICO 33D Farmhouse Apron Front Fireclay 33\" Double Bowl Kitchen Sink 1139-001-0120"
+    }
+   ],
+   "siteKodu": "1139-001-0120",
+   "siteAdi": "CLASSICO 33D Farmhouse Apron Front Fireclay 33\" Double Bowl Kitchen Sink",
+   "kategori": "Kitchen > Fireclay Kitchen Sinks > Fireclay Apron-Front Farmhouse Sinks",
+   "olcuDis": {
+    "length": "33\" (838 mm)",
+    "width": "18\" (457 mm)",
+    "height": "10\" (254 mm)"
+   },
+   "olcuIc": {
+    "length": "31 1/2\" (800 mm)",
+    "width": "16 1/2\" (419 mm)",
+    "height": "8 1/2\" (216 mm)"
+   },
+   "uzunlukMm": 838.0,
+   "genislikMm": 457.0,
+   "yukseklikMm": 254.0,
+   "agirlik": "92.46 lbs (42 kg)",
+   "gozSayisi": "2",
+   "batarya": "No faucet hole",
+   "dolap": "36\" (914 mm)",
+   "renkler": [
+    "Beyaz"
+   ],
+   "renkKodlari": [
+    "1139-001-0120",
+    "1139-002-0120",
+    "1139-004-0120",
+    "1139-006-0120",
+    "1139-010-0120",
+    "1139-014-0120",
+    "1139-020-0120",
+    "1139-025-0120"
+   ],
+   "montaj": "Apron front (farmhouse), çift yönlü montaj",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Reversible apron front",
+    "Removable bottom grid and strainer",
+    "Garbage disposal compatible",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/11390010120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/1139-001-0120.PT01.jpg",
+    "https://www.bocchiusa.com/uploads/products/11390010120.FRNT.jpg",
+    "https://www.bocchiusa.com/uploads/products/11390010120.SIDE.jpg"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": "https://www.bocchiusa.com/uploads/files/technical_drawings/1139XXX0120_TD.pdf",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/classico-33d_1139-001-0120_ss.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-FIRECLAY%20APRON%20FRONT%20KITCHEN%20SINKS-05-02-23%20FINAL.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/classico-33d-farmhouse-apron-front-fireclay-33quot-double-bowl-kitchen-sink-1139-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1584": {
+   "kod": "1584",
+   "uretimAdi": "Kohler Hreitage 100Cm Lavabo",
+   "grup": "LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1378": {
+   "kod": "1378",
+   "uretimAdi": "Veneto Project İnce Kenarli 100 Cm Lavabo",
+   "grup": "MİLANO LAVABO",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/milano-countertopwall-mounted-washbasin-1378-025-0126-p",
+     "baslik": "Milano Countertop/Wall Mounted Washbasin 1378-025-0126"
+    }
+   ],
+   "durum": "baglanti",
+   "siteAdi": "Milano Countertop/Wall Mounted Washbasin 1378-025-0126",
+   "eslesmeNotu": "Üretimde 'Veneto Project 100 cm', sitede 'Milano Countertop/Wall Mounted'. Ayrıntılar okunamadı.",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1378_MilanoLav_TechnicalSheet_SSb001-V2-0424.pdf"
+  },
+  "1346": {
+   "kod": "1346",
+   "uretimAdi": "30X19X10 Tek Göz Af Flat Ri̇m",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/contempo-30-farmhouse-apron-front-fireclay-30quot-single-bowl-kitchen-sink-1346-001-0120-p",
+     "baslik": "CONTEMPO 30 Farmhouse Apron Front Fireclay 30\" Single Bowl Kitchen Sink 1346-001-0120"
+    }
+   ],
+   "siteKodu": "1346-001-0120",
+   "siteAdi": "CONTEMPO 30 Farmhouse Apron Front Fireclay 30\" Single Bowl Kitchen Sink",
+   "kategori": "Kitchen > Fireclay Kitchen Sinks > Fireclay Apron-Front Farmhouse Sinks",
+   "olcuDis": {
+    "length": "30\" (762 mm)",
+    "width": "19\" (483 mm)",
+    "height": "10\" (254 mm)"
+   },
+   "olcuIc": {
+    "length": "28 1/2\" (724 mm)",
+    "width": "17 1/2\" (444 mm)",
+    "height": "8 7/8\" (225 mm)"
+   },
+   "uzunlukMm": 762.0,
+   "genislikMm": 483.0,
+   "yukseklikMm": 254.0,
+   "agirlik": "96.69 lbs (44 kg)",
+   "gozSayisi": "1",
+   "batarya": "No faucet hole",
+   "dolap": "33\" (838 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1346-001-0120",
+    "1346-002-0120",
+    "1346-004-0120",
+    "1346-005-0120",
+    "1346-006-0120",
+    "1346-010-0120",
+    "1346-014-0120",
+    "1346-020-0120",
+    "1346-025-0120"
+   ],
+   "montaj": "Apron front (farmhouse), çift yönlü montaj",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Reversible apron front",
+    "Removable bottom grid and strainer",
+    "Garbage disposal compatible",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/13460010120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/13460010120.FRNT.png",
+    "https://www.bocchiusa.com/uploads/products/13460010120.SIDE.png",
+    "https://www.bocchiusa.com/uploads/products/13460010120.TOPP.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": "https://www.bocchiusa.com/uploads/files/technical_drawings/1346XXX0120_TD.pdf",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/contempo-30_1346-001-0120_ss.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-FIRECLAY%20APRON%20FRONT%20KITCHEN%20SINKS-05-02-23%20FINAL.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/contempo-30-farmhouse-apron-front-fireclay-30quot-single-bowl-kitchen-sink-1346-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1137": {
+   "kod": "1137",
+   "uretimAdi": "Bocchi 24 Inch Duz Panel Evye",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/classico-24-farmhouse-apron-front-fireclay-24quot-single-bowl-kitchen-sink-1137-001-0120-p",
+     "baslik": "CLASSICO 24 Farmhouse Apron Front Fireclay 24\" Single Bowl Kitchen Sink 1137-001-0120"
+    }
+   ],
+   "siteKodu": "1137-001-0120",
+   "siteAdi": "CLASSICO 24 Farmhouse Apron Front Fireclay 24\" Single Bowl Kitchen Sink",
+   "kategori": "Kitchen > Fireclay Kitchen Sinks > Fireclay Apron-Front Farmhouse Sinks",
+   "olcuDis": {
+    "length": "24\" (618 mm)",
+    "width": "18\" (457 mm)",
+    "height": "10\" (254 mm)"
+   },
+   "olcuIc": {
+    "length": "22 1/2\" (572 mm)",
+    "width": "16 1/2\" (419 mm)",
+    "height": "8 1/2\" (216 mm)"
+   },
+   "uzunlukMm": 618.0,
+   "genislikMm": 457.0,
+   "yukseklikMm": 254.0,
+   "agirlik": "65.92 lbs (30 kg)",
+   "gozSayisi": "1",
+   "batarya": "No faucet hole",
+   "dolap": "27\" (686 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1137-001-0120",
+    "1137-002-0120",
+    "1137-004-0120",
+    "1137-006-0120",
+    "1137-010-0120",
+    "1137-014-0120",
+    "1137-020-0120",
+    "1137-025-0120"
+   ],
+   "montaj": "Apron front (farmhouse), çift yönlü montaj, dört yüzü sırlı",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Reversible apron-front install",
+    "Resists chip, discoloration, scratching and cracking",
+    "Handles heat from pots and pans",
+    "Removable bottom grid and strainer",
+    "Garbage disposal compatible",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/11370010120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/11370010120.PT00.png",
+    "https://www.bocchiusa.com/uploads/products/11370010120.PT01.png",
+    "https://www.bocchiusa.com/uploads/products/11370010120.PT02.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": "https://www.bocchiusa.com/uploads/files/technical_drawings/1137XXX0120_TD.pdf",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/classico-24_1137-001-0120_ss.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-FIRECLAY%20APRON%20FRONT%20KITCHEN%20SINKS-05-02-23%20FINAL.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/classico-24-farmhouse-apron-front-fireclay-24quot-single-bowl-kitchen-sink-1137-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1361": {
+   "kod": "1361",
+   "uretimAdi": "18.5X9 Ta(Tezgah Alti)Si̇li̇ndi̇ri̇k Offset Si̇fon",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/sotto-18r-undermount-fireclay-18quot-round-single-bowl-kitchen-sink-1361-001-0120-p",
+     "baslik": "SOTTO 18R Undermount Fireclay 18\" Round Single Bowl Kitchen Sink 1361-001-0120"
+    }
+   ],
+   "siteKodu": "1361-001-0120",
+   "siteAdi": "SOTTO 18R Undermount Fireclay 18\" Round Single Bowl Kitchen Sink",
+   "kategori": "Kitchen > Fireclay Kitchen Sinks > Fireclay Undermount/Drop-In Sinks",
+   "olcuDis": {
+    "length": "18 1/2\" (470 mm)",
+    "width": "18 1/2\" (470 mm)",
+    "height": "9\" (229 mm)"
+   },
+   "olcuIc": {
+    "length": "15 1/2\" (394 mm)",
+    "width": "15 1/2\" (394 mm)",
+    "height": "7 7/8\" (200 mm)"
+   },
+   "uzunlukMm": 470.0,
+   "genislikMm": 470.0,
+   "yukseklikMm": 229.0,
+   "agirlik": "26.63 lbs (12 kg)",
+   "gozSayisi": "1",
+   "batarya": "No faucet hole",
+   "dolap": "24\" (610 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1361-001-0120",
+    "1361-002-0120",
+    "1361-004-0120",
+    "1361-006-0120",
+    "1361-010-0120",
+    "1361-014-0120",
+    "1361-020-0120",
+    "1361-025-0120"
+   ],
+   "montaj": "Undermount veya Drop-In",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Resists chip, discoloration, scratching and cracking",
+    "Heat resistant",
+    "Removable bottom grid and strainer",
+    "Garbage disposal compatible",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/13610010120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/1361-001-0120.PT02.png",
+    "https://www.bocchiusa.com/uploads/products/13610010120.PT03.png",
+    "https://www.bocchiusa.com/uploads/products/13610010120.PT04.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": "https://www.bocchiusa.com/uploads/files/technical_drawings/1361XXX0120_TD.pdf",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1361_KitchenSink_TechnicalSheet_SS1022-V1-0517.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-DUAL%20MOUNT%20KITCHEN%20SINKS-3-30-22%20%281%29.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/sotto-18r-undermount-fireclay-18quot-round-single-bowl-kitchen-sink-1361-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1533": {
+   "kod": "1533",
+   "uretimAdi": "Milano 1393'Ün Yuvarlak Delikli Lavbosu",
+   "grup": "MİLANO LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1136": {
+   "kod": "1136",
+   "uretimAdi": "Bocchi 20 Inch Duz Panel Evye",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/classico-20-farmhouse-apron-front-fireclay-20quot-single-bowl-kitchen-sink-1136-001-0120-p",
+     "baslik": "CLASSICO 20 Farmhouse Apron Front Fireclay 20\" Single Bowl Kitchen Sink 1136-001-0120"
+    }
+   ],
+   "siteKodu": "1136-001-0120",
+   "siteAdi": "CLASSICO 20 Farmhouse Apron Front Fireclay 20\" Single Bowl Kitchen Sink",
+   "kategori": "Kitchen > Fireclay Kitchen Sinks > Fireclay Apron-Front Farmhouse Sinks",
+   "olcuDis": {
+    "length": "20\" (508 mm)",
+    "width": "18\" (457 mm)",
+    "height": "10\" (254 mm)"
+   },
+   "olcuIc": {
+    "length": "18 1/2\" (470 mm)",
+    "width": "16 1/2\" (419 mm)",
+    "height": "8 1/2\" (216 mm)"
+   },
+   "uzunlukMm": 508.0,
+   "genislikMm": 457.0,
+   "yukseklikMm": 254.0,
+   "agirlik": "55.91 lbs (25 kg)",
+   "gozSayisi": "1",
+   "batarya": "No faucet hole",
+   "dolap": "24\" (610 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1136-001-0120",
+    "1136-002-0120",
+    "1136-004-0120",
+    "1136-005-0120",
+    "1136-006-0120",
+    "1136-010-0120",
+    "1136-014-0120",
+    "1136-020-0120",
+    "1136-025-0120"
+   ],
+   "montaj": "Apron front (farmhouse), çift yönlü montaj, dört yüzü sırlı",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Reversible apron-front install",
+    "Resists chip, discoloration, scratching and cracking",
+    "Removable bottom grid and strainer",
+    "Garbage disposal compatible",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/11360010120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/11360010120.PT00.png",
+    "https://www.bocchiusa.com/uploads/products/11360010120.PT01.png",
+    "https://www.bocchiusa.com/uploads/products/11360010120.PT02.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": null,
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/classico-20_1136-001-0120_ss.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-FIRECLAY%20APRON%20FRONT%20KITCHEN%20SINKS-05-02-23%20FINAL.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/classico-20-farmhouse-apron-front-fireclay-20quot-single-bowl-kitchen-sink-1136-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1686": {
+   "kod": "1686",
+   "uretimAdi": "Bocchi Uk 55 X 460 X 22 Cn 1,3 Göz Evye",
+   "grup": "EVYE",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1646": {
+   "kod": "1646",
+   "uretimAdi": "Lavita Rimless 49 Cm Asma Klozet",
+   "grup": "ASMA KLOZET",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1470": {
+   "kod": "1470",
+   "uretimAdi": "Kare Mini Lavabo Ramazan Ateş",
+   "grup": "LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1690": {
+   "kod": "1690",
+   "uretimAdi": "Bocchi Uk 80 Cm Step Rim Tek Göz Desenli̇ Yüzeyde Taşma Deli̇k",
+   "grup": "EVYE",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1112": {
+   "kod": "1112",
+   "uretimAdi": "Etna Yarim Tezgah Lavabo",
+   "grup": "LAVABO",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/etna-countertop-washbasin-1112-001-0125-p",
+     "baslik": "Etna Countertop Washbasin 1112-001-0125"
+    }
+   ],
+   "durum": "baglanti",
+   "siteAdi": "Etna Countertop Washbasin 1112-001-0125"
+  },
+  "1325": {
+   "kod": "1325",
+   "uretimAdi": "Villeroy-Boch Graphic 600",
+   "grup": "LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1689": {
+   "kod": "1689",
+   "uretimAdi": "Bocchi Uk 60 Cm Step Rim Evye Desenli̇ Yüzeyde Taşma Deli̇k",
+   "grup": "EVYE",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1627": {
+   "kod": "1627",
+   "uretimAdi": "Bocchi Sotto Usa 24''X19''X10'' Merkezi Sifon Ta Evye",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/sotto-24-dual-mount-fireclay-24-1627-001-0120-p",
+     "baslik": "SOTTO 24 Dual-Mount Fireclay 24 1627-001-0120"
+    }
+   ],
+   "siteKodu": "1627-001-0120",
+   "siteAdi": "SOTTO 24 Dual-Mount Fireclay 24\"",
+   "kategori": "Kitchen > Workstation Sinks > Fireclay Workstation Sinks",
+   "olcuDis": {
+    "length": "24\" (609 mm)",
+    "width": "19\" (482 mm)",
+    "height": "10\" (254 mm)"
+   },
+   "olcuIc": {
+    "length": "21\" (533.4 mm)",
+    "width": "16\" (406.4 mm)",
+    "height": "9\" (228.6 mm)"
+   },
+   "uzunlukMm": 609.0,
+   "genislikMm": 482.0,
+   "yukseklikMm": 254.0,
+   "agirlik": "53.46 lbs (24.24 kg)",
+   "gozSayisi": "1",
+   "batarya": null,
+   "dolap": "27\" (685 mm)",
+   "renkler": [
+    "Beyaz"
+   ],
+   "renkKodlari": [
+    "1627-001-0120",
+    "1627-002-0120",
+    "1627-004-0120",
+    "1627-005-0120",
+    "1627-006-0120",
+    "1627-010-0120",
+    "1627-014-0120",
+    "1627-020-0120",
+    "1627-025-0120"
+   ],
+   "montaj": "Undermount, Drop-In veya 11/16\" Semi-Reveal",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Undermount, drop-in, or semi-reveal workstation install",
+    "Chrome strainer and stainless bottom grid included",
+    "Non-porous high-gloss glaze",
+    "Heat resistant up to 2000 °F",
+    "Requires minimum 30 in. base cabinet",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/1627-001-0120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/1627-001-0120.PT00.jpg",
+    "https://www.bocchiusa.com/uploads/products/1627-001-0120.PT01.jpg",
+    "https://www.bocchiusa.com/uploads/products/1627-001-0120.PT02.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": "https://www.bocchiusa.com/uploads/files/technical_drawings/sotto-24_1627-001-0120_td.pdf",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/sotto-24_1627-001-0120_ss.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-DUAL%20MOUNT%20KITCHEN%20SINKS-3-30-22%20%281%29.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/sotto-24-dual-mount-fireclay-24-1627-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1694": {
+   "kod": "1694",
+   "uretimAdi": "Bocchi Usa Sotto 34''Step Rim Çift Göz Evye",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/sotto-step-rim-34d-undermount-fireclay-34quot-double-bowl-kitchen-sink-1694-001-0120-p",
+     "baslik": "SOTTO STEP-RIM 34D Undermount Fireclay 34\" Double Bowl Kitchen Sink 1694-001-0120"
+    }
+   ],
+   "siteKodu": "1694-001-0120",
+   "siteAdi": "SOTTO STEP-RIM 34D Undermount Fireclay 34\" Double Bowl Kitchen Sink",
+   "kategori": "Kitchen > Workstation Sinks > Fireclay Workstation Sinks",
+   "olcuDis": {
+    "length": "34\" (864 mm)",
+    "width": "19\" (483 mm)",
+    "height": "10\" (254 mm)"
+   },
+   "olcuIc": {
+    "length": "31.24\" (794 mm)",
+    "width": "16.12\" (410 mm)",
+    "height": "8.52\" (225 mm)"
+   },
+   "uzunlukMm": 864.0,
+   "genislikMm": 483.0,
+   "yukseklikMm": 254.0,
+   "agirlik": "35 kg",
+   "gozSayisi": "2",
+   "batarya": null,
+   "dolap": "36\" (914 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1694-001-0120",
+    "1694-002-0120",
+    "1694-004-0120",
+    "1694-005-0120",
+    "1694-006-0120",
+    "1694-010-0120",
+    "1694-014-0120",
+    "1694-020-0120",
+    "1694-025-0120"
+   ],
+   "montaj": "Undermount, Drop-In veya Semi-Reveal",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Extreme resistance to chip, discoloration, scratching and cracking",
+    "Heat resistant",
+    "Removable bottom grid and strainer",
+    "Semi-reveal double workstation ledge; cutting board, colander, roller mat included",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/1694-001-0120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/1694-001-0120.PT01.png",
+    "https://www.bocchiusa.com/uploads/products/1694-001-0120.PT02.png",
+    "https://www.bocchiusa.com/uploads/products/1694-001-0120.TOPP.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": "https://www.bocchiusa.com/uploads/files/technical_drawings/1694-Model2.pdf",
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1694_TechnicalSheet.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-DUAL%20MOUNT%20KITCHEN%20SINKS-3-30-22%20%281%29.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/sotto-step-rim-34d-undermount-fireclay-34quot-double-bowl-kitchen-sink-1694-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1693": {
+   "kod": "1693",
+   "uretimAdi": "Bocchi Usa Sotto 34''Step Rim Tek Göz Evye",
+   "grup": "EVYE",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/sotto-step-rim-34-undermount-fireclay-34quot-single-bowl-kitchen-sink-1693-001-0120-p",
+     "baslik": "SOTTO STEP-RIM 34 Undermount Fireclay 34\" Single Bowl Kitchen Sink 1693-001-0120"
+    }
+   ],
+   "siteKodu": "1693-001-0120",
+   "siteAdi": "SOTTO STEP-RIM 34 Undermount Fireclay 34\" Single Bowl Kitchen Sink",
+   "kategori": "Kitchen > Workstation Sinks > Fireclay Workstation Sinks",
+   "olcuDis": {
+    "length": "34\" (864 mm)",
+    "width": "19\" (483 mm)",
+    "height": "10\" (254 mm)"
+   },
+   "olcuIc": {
+    "length": "31.24\" (794 mm)",
+    "width": "16.12\" (410 mm)",
+    "height": "8.52\" (225 mm)"
+   },
+   "uzunlukMm": 864.0,
+   "genislikMm": 483.0,
+   "yukseklikMm": 254.0,
+   "agirlik": "32 kg",
+   "gozSayisi": "1",
+   "batarya": null,
+   "dolap": "36\" (914 mm)",
+   "renkler": [
+    "Beyaz",
+    "Mat Beyaz",
+    "Siyah",
+    "Mat Siyah",
+    "Mat Gri",
+    "Mat Koyu Gri",
+    "Bisküvi",
+    "Mat Kahve",
+    "Safir Mavi"
+   ],
+   "renkKodlari": [
+    "1693-001-0120",
+    "1693-002-0120",
+    "1693-004-0120",
+    "1693-005-0120",
+    "1693-006-0120",
+    "1693-010-0120",
+    "1693-014-0120",
+    "1693-020-0120",
+    "1693-025-0120"
+   ],
+   "montaj": "Undermount, Drop-In veya Semi-Reveal",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Extreme resistance to chip, discoloration, scratching and cracking",
+    "Heat resistant",
+    "Removable bottom grid and strainer",
+    "Semi-reveal dual workstation ledge; accessories included",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/1693-001-0120.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/1693-001-0120.STILL.jpg",
+    "https://www.bocchiusa.com/uploads/products/1693-001-0120.PT01.png",
+    "https://www.bocchiusa.com/uploads/products/1693-001-0120.PT02.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": null,
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1693_TechnicalSheet.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/Bocchi-manual-DUAL%20MOUNT%20KITCHEN%20SINKS-3-30-22%20%281%29.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/sotto-step-rim-34-undermount-fireclay-34quot-single-bowl-kitchen-sink-1693-001-0120-p",
+   "durum": "dogrulandi"
+  },
+  "1384": {
+   "kod": "1384",
+   "uretimAdi": "Bocchi 56X45 Cm Drop In Tezgah Alti Lavabo",
+   "grup": "LAVABO",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/parma-20-undermount-bathroom-sink-with-overflow-1384-004-0125-p",
+     "baslik": "PARMA 20 Undermount bathroom sink with overflow 1384-004-0125"
+    },
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/parma-undercounter-washbasin-1384-001-0125-p",
+     "baslik": "Parma Undercounter Washbasin 1384-001-0125"
+    }
+   ],
+   "siteKodu": "1384-004-0125",
+   "siteAdi": "PARMA 20 Undermount bathroom sink with overflow",
+   "kategori": "Bathroom > Sinks > Undermount Sink (Bath)",
+   "olcuDis": {
+    "length": "22.4\" (560 mm)",
+    "width": "17.7\" (450 mm)",
+    "height": "7.3\" (185 mm)"
+   },
+   "olcuIc": {
+    "length": "19.5\" (496 mm)",
+    "width": "15.2\" (386 mm)",
+    "height": "6\" (147 mm)"
+   },
+   "uzunlukMm": 560.0,
+   "genislikMm": 450.0,
+   "yukseklikMm": 185.0,
+   "agirlik": "17.86",
+   "gozSayisi": null,
+   "batarya": "none",
+   "dolap": null,
+   "renkler": [
+    "Mat Siyah"
+   ],
+   "renkKodlari": [
+    "1384-004-0125",
+    "1384-001-0125",
+    "1384-002-0125",
+    "1384-005-0125",
+    "1384-010-0125",
+    "1384-014-0125"
+   ],
+   "montaj": "Tezgah altı (undermount)",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Classic oval shape",
+    "Resists chip, discoloration, scratching and cracking",
+    "With overflow",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/1384-004-0125.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/1384-004-0125.PT02.png",
+    "https://www.bocchiusa.com/uploads/products/1384-004-0125.TOPP.png",
+    "https://www.bocchiusa.com/uploads/products/1384-004-0125.FRNT.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": null,
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1384_ParmaLav_TechnicalSheet_SSb001-V1-0120.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/BOCCHI%20Bathroom%20Undermount%20Sink%20Installation%20Instructions.pdf",
+   "cad": "https://www.bocchiusa.com/uploads/files/technical_drawings/1384-0125-technical-drawing.dwg",
+   "detayKaynak": "https://www.bocchiusa.com/parma-20-undermount-bathroom-sink-with-overflow-1384-004-0125-p",
+   "durum": "dogrulandi",
+   "eslesmeNotu": "Üretimde '56x45 Drop In', sitede 'Parma 20' 560 × 450 mm. Ölçü uyumlu."
+  },
+  "1328": {
+   "kod": "1328",
+   "uretimAdi": "Villeroy-Boch Graphics 800",
+   "grup": "LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1503": {
+   "kod": "1503",
+   "uretimAdi": "Milano 100 Cm Ince Kenarli Yuvarlak Delikli Lavabo",
+   "grup": "MİLANO LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1215": {
+   "kod": "1215",
+   "uretimAdi": "As Loft 50Cm Tezgah Üstü Lavabo",
+   "grup": "LAVABO",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/milano-bowl-washbasin-1215-019-0125-p",
+     "baslik": "Milano Bowl Washbasin 1215-019-0125"
+    }
+   ],
+   "durum": "kontrol",
+   "siteAdi": "Milano Bowl Washbasin 1215-019-0125",
+   "kontrolNotu": "Üretim adı 'As Loft 50 cm Tezgah Üstü', sitede 'Milano Bowl Washbasin'. Tip uyumlu, ad farklı."
+  },
+  "1171": {
+   "kod": "1171",
+   "uretimAdi": "Bocchi Tornado Flashing Asma Klozet",
+   "grup": "ASMA KLOZET",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/speciale-jet-flush-wall-mounted-toilet-without-bidet-pipe-1171-005-0129-p",
+     "baslik": "Speciale Jet Flush Wall Mounted Toilet without Bidet Pipe 1171-005-0129"
+    }
+   ],
+   "durum": "kontrol",
+   "siteAdi": "Speciale Jet Flush Wall Mounted Toilet without Bidet Pipe 1171-005-0129",
+   "kontrolNotu": "Üretim adı 'Tornado Flashing Asma Klozet', sitede 'Speciale Jet Flush Wall Mounted Toilet'. Tip uyumlu, ad farklı."
+  },
+  "1478": {
+   "kod": "1478",
+   "uretimAdi": "Bocchi Slim Line  Round 38 Cm Counter Top Wb",
+   "grup": "ÇANAK LAVABO",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/sottile-15r-vessel-sink-1478-002-0125-p",
+     "baslik": "SOTTILE 15R Vessel sink 1478-002-0125"
+    },
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/sottile-slim-line-countertop-washbasin-1478-001-0125-p",
+     "baslik": "Sottile Slim Line Countertop Washbasin 1478-001-0125"
+    }
+   ],
+   "siteKodu": "1478-002-0125",
+   "siteAdi": "SOTTILE 15R Vessel sink",
+   "kategori": "Bathroom > Sinks > Vessels",
+   "olcuDis": {
+    "length": "15.04\" (382 mm)",
+    "width": "15.04\" (382 mm)",
+    "height": "4.53\" (115 mm)"
+   },
+   "olcuIc": null,
+   "uzunlukMm": 382.0,
+   "genislikMm": 382.0,
+   "yukseklikMm": 115.0,
+   "agirlik": "17.09",
+   "gozSayisi": null,
+   "batarya": "none",
+   "dolap": null,
+   "renkler": [
+    "Mat Beyaz"
+   ],
+   "renkKodlari": [
+    "1478-002-0125",
+    "1478-001-0125",
+    "1478-004-0125",
+    "1478-005-0125",
+    "1478-006-0125",
+    "1478-010-0125",
+    "1478-012-0125",
+    "1478-014-0125",
+    "1478-029-0125",
+    "1478-033-0125",
+    "1478-401-0125",
+    "1478-403-0125"
+   ],
+   "montaj": "Tezgah üstü (vessel) veya yarı gömme",
+   "ozellikler": [
+    "High-pressure cast fine fireclay",
+    "Modern shape with carved outside edges",
+    "Resists chip, discoloration, scratching and cracking",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/14780020125.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/14780020125.PT02.png",
+    "https://www.bocchiusa.com/uploads/products/14780020125.SIDE.png",
+    "https://www.bocchiusa.com/uploads/products/14780020125.TOPP.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": null,
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1478_SottileVessel_TechnicalSheet_SSb001-V1-0120.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/BOCCHI-manual-VESSEL-BATHROOM-SINKS-12-26-22.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/sottile-15r-vessel-sink-1478-002-0125-p",
+   "durum": "dogrulandi"
+  },
+  "1675": {
+   "kod": "1675",
+   "uretimAdi": "Bocchi Turboflush Softclose Wall Hang Vc",
+   "grup": "ASMA KLOZET",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI Avrupa (EN)",
+     "url": "https://www.bocchibagno.com/en/speciale-swirl-jet-flush-rimless-wall-mounted-toilet-without-bidet-pipe-1675-007-0129-p",
+     "baslik": "Speciale Swirl Jet Flush Rimless Wall Mounted Toilet without Bidet Pipe 1675-007-0129"
+    }
+   ],
+   "durum": "kontrol",
+   "siteAdi": "Speciale Swirl Jet Flush Rimless Wall Mounted Toilet without Bidet Pipe 1675-007-0129",
+   "kontrolNotu": "Üretim adı 'Turboflush Softclose Wall Hang', sitede 'Speciale Swirl Jet Flush Rimless'. Tip uyumlu, ad farklı."
+  },
+  "1702": {
+   "kod": "1702",
+   "uretimAdi": "Milano 455 X 285 Mm Countertop Compatible Wb Left-Handed",
+   "grup": "LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1703": {
+   "kod": "1703",
+   "uretimAdi": "Milano 455 X 285 Mm Countertop Compatible Wb Right-Handed",
+   "grup": "LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1418": {
+   "kod": "1418",
+   "uretimAdi": "Pliger 37X23 Cm Mini Lavabo Armatür Soldan",
+   "grup": "LAVABO",
+   "kaynaklar": [
+    {
+     "site": "BOCCHI ABD",
+     "url": "https://www.bocchiusa.com/milano-15-lft-petite-wall-hung-sink-with-single-hole-faucet-on-left-side-facing-1418-004-0126-p",
+     "baslik": "MILANO 15 (Lft.) Petite wall-hung sink with single-hole faucet on left-side-facing 1418-004-0126"
+    }
+   ],
+   "siteKodu": "1418-004-0126",
+   "siteAdi": "MILANO 15 (Lft.) Petite wall-hung sink, faucet left",
+   "kategori": "Bathroom > Sinks > Wall-Hung and Console Sinks",
+   "olcuDis": {
+    "length": "14.75\" (370 mm)",
+    "width": "9\" (230 mm)",
+    "height": "4.33\" (110 mm)"
+   },
+   "olcuIc": null,
+   "uzunlukMm": 370.0,
+   "genislikMm": 230.0,
+   "yukseklikMm": 110.0,
+   "agirlik": "13.1",
+   "gozSayisi": null,
+   "batarya": "single-hole (solda)",
+   "dolap": null,
+   "renkler": [
+    "Mat Siyah"
+   ],
+   "renkKodlari": [
+    "1418-004-0126",
+    "1418-001-0126",
+    "1418-002-0126",
+    "1418-005-0126",
+    "1418-006-0126",
+    "1418-010-0126",
+    "1418-012-0126",
+    "1418-014-0126",
+    "1418-029-0126",
+    "1418-033-0126"
+   ],
+   "montaj": "Duvara asma veya tezgah üstü",
+   "ozellikler": [
+    "Petite size for small spaces",
+    "High-pressure casted fine fireclay",
+    "Extreme resistance to chip, discoloration, scratching and cracking",
+    "Resistant to extreme heat up to 2000 °F",
+    "Limited Lifetime Warranty"
+   ],
+   "gorsel": "https://www.bocchiusa.com/uploads/products/14180040126.MAIN.jpg",
+   "galeri": [
+    "https://www.bocchiusa.com/uploads/products/14180040126.PT01.png",
+    "https://www.bocchiusa.com/uploads/products/14180040126.SIDE.png",
+    "https://www.bocchiusa.com/uploads/products/14180040126.TOPP.png"
+   ],
+   "teknikResimGorsel": null,
+   "teknikResimTuru": null,
+   "pdfTeknik": null,
+   "pdfSpec": "https://www.bocchiusa.com/uploads/files/specification_sheets/1418_MilanoLav_TechnicalSheet_SSb001-V3-1022.pdf",
+   "pdfMontaj": "https://www.bocchiusa.com/uploads/files/installation_instructions/BOCCHI-manual-BATHROOM%20SINKS%20WALL-MOUNT%20AND%20COUNTER%20SET-RN-12-26-22.pdf",
+   "cad": null,
+   "detayKaynak": "https://www.bocchiusa.com/milano-15-lft-petite-wall-hung-sink-with-single-hole-faucet-on-left-side-facing-1418-004-0126-p",
+   "durum": "dogrulandi",
+   "eslesmeNotu": "Üretimde 'Pliger 37x23 armatür solda', sitede 'Milano 15 (Lft.)'. Ölçü uyumlu."
+  },
+  "1113": {
+   "kod": "1113",
+   "uretimAdi": "Sonia P08 80 Cm Lavabo",
+   "grup": "MİLANO LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1660": {
+   "kod": "1660",
+   "uretimAdi": "Yarim Tezgah Lavabo 56 Cm Di̇kdörtgen Su Taşma Deli̇kli̇",
+   "grup": "LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  },
+  "1161": {
+   "kod": "1161",
+   "uretimAdi": "Sonia P06 60 Cm Lavabo",
+   "grup": "MİLANO LAVABO",
+   "kaynaklar": [],
+   "durum": "bulunamadi"
+  }
+ }
+}

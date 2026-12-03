@@ -1,0 +1,4 @@
+# Gerçek üretim verisi içeren derlenmiş panel ve kaynak Excel'ler herkese açık depoya konmaz
+dist/
+*.xlsx
+data/hedefler.local.json

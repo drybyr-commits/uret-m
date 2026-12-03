@@ -1,0 +1,6 @@
+{
+  "netDepoAy": null,
+  "netDepoNot": "Aylık net depo hedefi (adet). Gerçek değer data/hedefler.local.json dosyasında tutulur; depoya konmaz.",
+  "uretimAy": null,
+  "uretimNot": ""
+}
