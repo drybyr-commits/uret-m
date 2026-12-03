@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>BOCCHI | Kütahya Üretim Yönetim ve Karar Destek Sistemi</title>
+<style>/*CSS*/</style>
+</head><body>
+<div class="app">
+  <aside class="side" id="side">
+    <div class="brand"><b>BOCCHI</b> | KÜTAHYA<span>Üretim Yönetim ve Karar Destek Sistemi</span></div>
+    <nav id="nav"></nav>
+    <div class="foot">Sunucusuz çalışır. Veriler yalnız bu tarayıcıda (IndexedDB) saklanır.<br>Ürün kodu tüm modüllerin ana referansıdır.<br><span id="buildinfo"></span></div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <div class="toprow">
+        <button class="btn ham" onclick="document.getElementById('side').classList.toggle('on')" aria-label="Menü">☰</button>
+        <div class="title" id="ptitle"></div>
+        <div class="search"><input id="q" placeholder="Ürün kodu / adı ara (ör. 1416)" autocomplete="off"><div class="sugg" id="sugg"></div></div>
+        <button class="btn" onclick="APP.exportAll()" title="Tüm panel verisini Excel'e aktar">⬇ Excel</button>
+        <button class="btn" onclick="window.print()" title="Yönetici raporu yazdır / PDF">🖨 Rapor</button>
+        <button class="btn" onclick="APP.theme()" title="Açık / koyu tema">◐</button>
+      </div>
+      <div class="filters">
+        <label>Senaryo<select id="f_sc"><option value="mevcut">Mevcut verimlilik</option><option value="iyilestirme">Mantıklı iyileşme (Aralık hedef)</option><option value="hedef">Olması gereken (hedef plan)</option></select></label>
+        <label>Makine / tezgah<select id="f_tz"></select></label>
+        <label>Ürün grubu<select id="f_gr"></select></label>
+        <label>Müşteri<select id="f_mu"></select></label>
+        <label>Proses<select id="f_pr"></select></label>
+        <label>Tarih başı<input type="date" id="f_t1"></label>
+        <label>Tarih sonu<input type="date" id="f_t2"></label>
+        <span class="chip" id="chipq" onclick="APP.clearQ()"></span>
+      </div>
+    </header>
+    <div id="printhdr" class="printhdr"></div>
+    <section class="content" id="content"><div class="empty">Panel yükleniyor…</div></section>
+  </main>
+</div>
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+<div class="zoom" id="zoom"><div class="zbar"><button class="btn sm" onclick="event.stopPropagation();APP.zstep(1.25)">＋</button><button class="btn sm" onclick="event.stopPropagation();APP.zstep(0.8)">－</button><button class="btn sm" onclick="event.stopPropagation();APP.zstep(0)">1:1</button><a class="btn sm" id="zdl" download onclick="event.stopPropagation()">⬇ İndir</a><button class="btn sm gold" onclick="event.stopPropagation();APP.zclose()">✕ Kapat</button></div><img id="zoomimg" alt="Büyütülmüş görsel"></div>
+<script>/*XLSX*/</script>
+<script>/*CHART*/</script>
+<script>/*DATA*/</script>
+<script>/*PARSER*/</script>
+<script>/*APP*/</script>
+</body></html>
