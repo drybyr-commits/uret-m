@@ -101,7 +101,7 @@ Yedek: düzenli olarak **Yedek al (JSON)** yapın. Başka bilgisayarda **Yedeği
 
 ## 8. Hedefler
 
-- **Aylık net depo hedefi** ve **aylık üretim hedefi** panelde ayrı tutulur. Gömülü değerler kullanıcı kararıdır; kaynağı ve notu Yönetici Özeti kartında görünür.
+- **Mevcut duruma göre hedef** (net depo, Aralık hedef tablosu) ve **iyileştirilmiş hedef** panelde ayrı tutulur. Gömülü değerler kullanıcı kararıdır; kaynağı ve notu Yönetici Özeti kartında görünür.
 - Kitapta bilgi amaçlı geçen başka hedef rakamları panel hedefi sayılmaz.
 - Hedefleri **Veri Yönetimi → Hedefler** bölümünden değiştirebilirsiniz. Her değişiklik kayda geçer.
 
